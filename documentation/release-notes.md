@@ -2,6 +2,11 @@
 
 Overzicht van wijzigingen per versie van de Haal Centraal-plugin.
 
+## 3.0.0
+
+Vereist Valtimo 13.57.0 of hoger. De plugin is bijgewerkt naar Spring Boot 4 en Jackson 3 en werkt daardoor niet
+meer met eerdere Valtimo-versies.
+
 ## 2.1.0
 
 Nieuwe plugin **Haal Centraal BRP Personen** (BRP API Personen v2.7.0): personen raadplegen met BSN en zoeken op naam, geboortedatum, adres, nummeraanduiding of adresseerbaar object.

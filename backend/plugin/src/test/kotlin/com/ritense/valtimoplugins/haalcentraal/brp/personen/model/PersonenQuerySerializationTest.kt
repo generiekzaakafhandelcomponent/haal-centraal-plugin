@@ -17,11 +17,11 @@
 
 package com.ritense.valtimoplugins.haalcentraal.brp.personen.model
 
-import com.fasterxml.jackson.databind.JsonNode
-import com.fasterxml.jackson.module.kotlin.jacksonObjectMapper
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertFalse
 import org.junit.jupiter.api.Test
+import tools.jackson.databind.JsonNode
+import tools.jackson.module.kotlin.jacksonObjectMapper
 
 class PersonenQuerySerializationTest {
     private val objectMapper = jacksonObjectMapper()
