@@ -17,8 +17,6 @@
 
 package com.ritense.valtimoplugins.haalcentraal.brp.plugin
 
-import com.fasterxml.jackson.module.kotlin.convertValue
-import com.fasterxml.jackson.module.kotlin.jacksonObjectMapper
 import com.ritense.plugin.annotation.Plugin
 import com.ritense.plugin.annotation.PluginAction
 import com.ritense.plugin.annotation.PluginActionProperty
@@ -30,6 +28,8 @@ import com.ritense.valtimoplugins.haalcentraal.brp.service.HaalCentraalBrpServic
 import com.ritense.valtimoplugins.haalcentraalauth.HaalCentraalAuthentication
 import io.github.oshai.kotlinlogging.KotlinLogging
 import org.operaton.bpm.engine.delegate.DelegateExecution
+import tools.jackson.module.kotlin.convertValue
+import tools.jackson.module.kotlin.jacksonObjectMapper
 import java.net.URI
 
 @Plugin(
@@ -81,6 +81,6 @@ class HaalCentraalBrpPlugin(
     companion object {
         private val logger = KotlinLogging.logger { }
         private val QUERY_TYPE = "BewoningMetPeildatum"
-        private val objectMapper = jacksonObjectMapper().findAndRegisterModules()
+        private val objectMapper = jacksonObjectMapper()
     }
 }
