@@ -2,6 +2,10 @@
 
 Overzicht van wijzigingen per versie van de Haal Centraal-plugin.
 
+## 2.2.0
+
+Actie `hc-brp-get-bewoningen` geeft nu ook onvolledige geboortedata door: bij `geboorte.datum` van `bewoners` en `mogelijkeBewoners` komen de velden `jaar`, `maand` en `onbekend` mee (typen `JaarMaandDatum`, `JaarDatum` en `DatumOnbekend`). De plugin vult geen datum aan; de afnemer bepaalt zelf hoe een onvolledige datum wordt geïnterpreteerd. Alleen nieuwe velden, dus geen breaking change.
+
 ## 2.1.0
 
 Nieuwe plugin **Haal Centraal BRP Personen** (BRP API Personen v2.7.0): personen raadplegen met BSN en zoeken op naam, geboortedatum, adres, nummeraanduiding of adresseerbaar object.
