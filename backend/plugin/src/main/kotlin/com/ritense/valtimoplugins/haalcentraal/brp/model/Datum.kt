@@ -21,4 +21,8 @@ data class Datum(
     val type: String? = null,
     val datum: String? = null,
     val langFormat: String? = null,
+    // Set for the incomplete date types JaarMaandDatum, JaarDatum and DatumOnbekend; passed through as-is.
+    val jaar: Int? = null,
+    val maand: Int? = null,
+    val onbekend: Boolean? = null,
 )
