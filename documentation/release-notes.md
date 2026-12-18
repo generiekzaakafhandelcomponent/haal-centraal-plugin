@@ -2,6 +2,11 @@
 
 Overzicht van wijzigingen per versie van de Haal Centraal-plugin.
 
+## 3.0.0
+
+Vereist Valtimo 13.58.0 of hoger. De plugin is bijgewerkt naar Spring Boot 4 en Jackson 3 en werkt daardoor niet
+meer met eerdere Valtimo-versies.
+
 ## 2.2.0
 
 Actie `hc-brp-get-bewoningen` geeft nu ook onvolledige geboortedata door: bij `geboorte.datum` van `bewoners` en `mogelijkeBewoners` komen de velden `jaar`, `maand` en `onbekend` mee (typen `JaarMaandDatum`, `JaarDatum` en `DatumOnbekend`). De plugin vult geen datum aan; de afnemer bepaalt zelf hoe een onvolledige datum wordt geïnterpreteerd. Alleen nieuwe velden, dus geen breaking change.

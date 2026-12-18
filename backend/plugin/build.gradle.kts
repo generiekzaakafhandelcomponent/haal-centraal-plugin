@@ -18,8 +18,6 @@
 val haalCentraalAuthVersion: String by project
 val kotlinLoggingVersion: String by project
 val mockitoKotlinVersion: String by project
-val reactorNettyVersion: String by project
-val springWebfluxVersion: String by project
 
 dockerCompose {
     setProjectName("HaalCentraal")
@@ -39,14 +37,14 @@ dependencies {
     compileOnly("io.github.oshai:kotlin-logging-jvm:$kotlinLoggingVersion")
 
     compileOnly("org.springframework.boot:spring-boot-starter-data-jpa")
-    compileOnly("com.fasterxml.jackson.module:jackson-module-kotlin")
+    compileOnly("tools.jackson.module:jackson-module-kotlin")
 
     compileOnly("com.ritense.valtimoplugins:haal-centraal-authentication:$haalCentraalAuthVersion")
 
     // Netty and WebClient
-    implementation("io.projectreactor.netty:reactor-netty-core:$reactorNettyVersion")
-    implementation("io.projectreactor.netty:reactor-netty-http:$reactorNettyVersion")
-    compileOnly("org.springframework:spring-webflux:$springWebfluxVersion")
+    implementation("io.projectreactor.netty:reactor-netty-core")
+    implementation("io.projectreactor.netty:reactor-netty-http")
+    compileOnly("org.springframework:spring-webflux")
 
     // Testing
     testImplementation("com.ritense.valtimo:building-block")

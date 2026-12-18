@@ -25,9 +25,9 @@ import java.net.URI
 class HaalCentraalWebClient(
     private val restClientBuilder: RestClient.Builder,
 ) {
-    inline fun <reified T : Any, R : Any?> get(
+    inline fun <reified T : Any, R : Any> get(
         uri: URI,
-        request: R?,
+        request: R,
         authentication: HaalCentraalAuthentication,
     ): T? {
         val restClient = buildRestClient(authentication)
